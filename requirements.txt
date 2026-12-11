@@ -1,0 +1,10 @@
+ezdxf==1.4.4
+numpy==1.26.4
+scipy==1.13.0
+Shapely==2.1.2
+Pillow==10.2.0
+fonttools==4.25.0
+pyparsing==3.0.9
+typing-extensions==4.12.2
+defusedxml==0.7.1
+scikit-image==0.22.0
